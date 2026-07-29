@@ -33,7 +33,7 @@ test("the export has an entry point at its root", async () => {
 });
 
 test("the page is prerendered, not an empty shell that needs JS to read", () => {
-  assert.match(html, /What changes when/);
+  assert.match(html, /Corrected FRET efficiency calculations/);
   assert.match(html, /FRET GEOMETRY EXPLORER/);
 });
 

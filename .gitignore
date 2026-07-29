@@ -16,6 +16,7 @@ next-env.d.ts
 # Local working directories (see CLAUDE.md)
 /archive/
 /scratch/
+.history/
 
 # Test and coverage output
 /coverage/

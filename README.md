@@ -5,11 +5,11 @@ impose on a FRET measurement.
 
 **Live site: https://cabb99.github.io/fret-corrections/**
 
-For two fixed dyes, a single donor–acceptor distance `r` sets the transfer
-efficiency through `E(r) = 1/[1 + (r/R₀)⁶]`. A flexible linker breaks that
+For two fixed dyes, a single donor-acceptor distance `r` sets the transfer
+efficiency through `E(r) = 1/[1 + (r/R0)^6]`. A flexible linker breaks that
 one-to-one relation: even with the attachment points held fixed, each dye
 explores a three-dimensional region, so one anchor separation produces a
-distribution of dye–dye distances. Because `E(r)` is strongly nonlinear,
+distribution of dye-dye distances. Because `E(r)` is strongly nonlinear,
 evaluating it at the mean distance is not the same as averaging it over the
 distribution. This site computes the latter and shows how far apart the two
 answers are.
@@ -18,7 +18,7 @@ answers are.
 
 - Two dye-position models: a **solid sphere** and a **Gaussian shell**, each
   isotropic about its attachment point.
-- The corrected response `⟨E⟩(D)` plotted against the naive point-dye curve.
+- The corrected response `<E>(D)` plotted against the naive point-dye curve.
 - A draggable spatial view showing the local transfer propensity of each
   allowed dye position.
 - A pair-distance histogram from 6500 quasi-random (Halton) position pairs.
@@ -34,9 +34,9 @@ distance histogram and to validate the reduced integral.
 ### Assumptions
 
 Donor and acceptor positions are independent, each distribution is isotropic
-about its attachment point, and both dyes use the same radial model. `R₀` is
-taken to contain the orientational factor, so `κ²` is not integrated separately.
-Excluded volume and dye–surface interactions are **not** modelled — see
+about its attachment point, and both dyes use the same radial model. `R0` is
+taken to contain the orientational factor, so `kappa^2` is not integrated separately.
+Excluded volume and dye-surface interactions are **not** modelled - see
 `Related approaches` in the site for AV/ACV methods that do.
 
 ## Running it locally
@@ -48,7 +48,7 @@ npm install
 npm run dev          # development server at http://localhost:3000
 ```
 
-To check a production build the way GitHub Pages will actually serve it — from a
+To check a production build the way GitHub Pages will actually serve it - from a
 repository subpath, which is where path bugs show up:
 
 ```bash
@@ -75,7 +75,7 @@ which builds the static export, runs the tests against it, and publishes to
 GitHub Pages. The workflow enables Pages on first run and derives the path
 prefix from the Pages API, so there is nothing to configure by hand.
 
-The site is a fully client-side React app exported to static HTML — every
+The site is a fully client-side React app exported to static HTML - every
 calculation runs in the browser, and there is no server, database, or API.
 
 ## Layout
@@ -83,10 +83,10 @@ calculation runs in the browser, and there is no server, database, or API.
 ```
 app/         page.tsx (the whole application), layout.tsx, globals.css
 public/      favicon
-scripts/     preview.mjs — dependency-free static server for out/
-tests/       export.test.mjs — contract for the published artifact
+scripts/     preview.mjs - dependency-free static server for out/
+tests/       export.test.mjs - contract for the published artifact
 ```
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).

@@ -14,7 +14,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const metadata: Metadata = {
   title: "FRET Geometry Explorer",
   description:
-    "How flexible fluorophore linkers turn one donor–acceptor distance into a range of distances, and how that changes the measured FRET efficiency.",
+    "How flexible fluorophore linkers turn one donor-acceptor distance into a range of distances, and how that changes the measured FRET efficiency.",
   icons: {
     icon: `${basePath}/favicon.svg`,
     shortcut: `${basePath}/favicon.svg`,
